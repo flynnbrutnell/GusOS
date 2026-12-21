@@ -5,9 +5,8 @@ GusOS is a small Operating System that was made using
 
 # Good To Know
 
-The File "gusos_disk.img" isnt important to using the OS.
-
-It was simply just a file im using to test/make the file system!
+The File "gusos_disk.img" isnt important to using the OS. It was simply just a
+file im using to test/make the file system!
 
 # Credits
 
