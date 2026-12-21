@@ -1,0 +1,20 @@
+{
+  "targetArch": "x64",
+  "qemu": {
+    "memory": "512M",
+    "machineType": "q35",
+    "cpuModel": "max",
+    "enableNetwork": false,
+    "networkPorts": "5555",
+    "serialMode": "stdio",
+    "networkCard": "none",
+    "portForwards": [],
+    "keyboard": "ps2",
+    "mouse": "ps2",
+    "audio": "none",
+    "extraArgs": "",
+    "disks": [
+        "D:/COOS/gusos_disk.img"
+    ]
+  }
+}
