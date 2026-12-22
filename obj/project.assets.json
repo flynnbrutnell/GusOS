@@ -728,7 +728,7 @@
         }
       }
     },
-    "net10.0/win-x64": {
+    "net10.0/linux-x64": {
       "Cosmos.Build.Analyzer.Patcher/3.0.99": {
         "type": "package",
         "dependencies": {
@@ -828,6 +828,9 @@
           "Cosmos.Kernel.Plugs": "3.0.99",
           "Cosmos.Kernel.System": "3.0.99"
         },
+        "runtime": {
+          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.dll": {}
+        },
         "build": {
           "build/Cosmos.Kernel.props": {}
         }
@@ -851,6 +854,9 @@
           "Cosmos.Build.API": "3.0.99",
           "Cosmos.Kernel.Boot.Limine": "3.0.99",
           "Cosmos.Kernel.Debug": "3.0.99"
+        },
+        "runtime": {
+          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.Core.dll": {}
         },
         "build": {
           "build/Cosmos.Kernel.Core.props": {},
@@ -910,6 +916,9 @@
           "Cosmos.Build.Common": "3.0.99",
           "Cosmos.Kernel.Core": "3.0.99"
         },
+        "runtime": {
+          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.HAL.dll": {}
+        },
         "build": {
           "build/Cosmos.Kernel.HAL.props": {}
         }
@@ -952,6 +961,9 @@
           "Cosmos.Kernel.HAL.X64": "3.0.99",
           "Cosmos.Kernel.System": "3.0.99"
         },
+        "runtime": {
+          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.Plugs.dll": {}
+        },
         "build": {
           "build/Cosmos.Kernel.Plugs.props": {}
         }
@@ -978,6 +990,9 @@
         "dependencies": {
           "Cosmos.Kernel.Core": "3.0.99",
           "Cosmos.Kernel.HAL": "3.0.99"
+        },
+        "runtime": {
+          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.System.dll": {}
         },
         "build": {
           "build/Cosmos.Kernel.System.props": {}
@@ -3186,7 +3201,11 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+            "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+            "version": "[10.0.15, 10.0.15]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.linux-x64",
             "version": "[10.0.15, 10.0.15]"
           },
           {
@@ -3194,15 +3213,11 @@
             "version": "[10.0.15, 10.0.15]"
           },
           {
-            "name": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x64",
+            "name": "Microsoft.NETCore.App.Runtime.linux-x64",
             "version": "[10.0.15, 10.0.15]"
           },
           {
-            "name": "Microsoft.NETCore.App.Runtime.win-x64",
-            "version": "[10.0.15, 10.0.15]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+            "name": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64",
             "version": "[10.0.15, 10.0.15]"
           },
           {
@@ -3493,7 +3508,7 @@
       }
     },
     "runtimes": {
-      "win-x64": {
+      "linux-x64": {
         "#import": []
       }
     }

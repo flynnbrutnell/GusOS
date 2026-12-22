@@ -26,4 +26,4 @@ file im using to test/make the file system!
 
 I only made GusOS for fun.
 
-~ <i>[Flynn Brutnell](https://github.com/flynnbrutnell)</i>
+~ <i>[Flynn Brutnell](https://github.com/flynnbrutnell)</i>\
