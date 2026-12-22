@@ -1,0 +1,8 @@
+22/12/26 lines at top of windows:
+                // Add diagonal glass reflection streak across the top/titlebar
+                if (actualY < titleBarHeight && ((actualX + actualY * 2) % 90 < 25))
+                {
+                    r = Math.Min(255, r + 35);
+                    g = Math.Min(255, g + 35);
+                    b = Math.Min(255, b + 40);
+                }

@@ -2,7 +2,7 @@
 namespace Cosmos.Kernel.System.Internal;
 
 /// <summary>The kernel's entry point: registers the drivers in the manifest, then the kernel, and starts it.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("Cosmos.Kernel.SourceGenerators.CosmosEntryPointGenerator", "3.0.99.0")]
+[global::System.CodeDom.Compiler.GeneratedCode("Cosmos.Kernel.SourceGenerators.CosmosEntryPointGenerator", "3.0.105.0")]
 public static class CosmosEntryPoint
 {
     /// <summary>Called by the runtime startup code once the managed world is up.</summary>

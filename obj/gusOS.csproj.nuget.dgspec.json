@@ -50,55 +50,55 @@
           "dependencies": {
             "Cosmos.Build.Analyzer.Patcher": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Build.Asm": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Build.CC": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Build.Common": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Build.Ilc": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Build.Patcher": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.Core.X64": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.HAL.X64": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.Native.MultiArch": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.Native.X64": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.SourceGenerators": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Cosmos.Kernel.System": {
               "target": "Package",
-              "version": "[3.0.99, )"
+              "version": "[3.0.105, )"
             },
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",

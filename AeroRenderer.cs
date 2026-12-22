@@ -98,14 +98,6 @@ public static class AeroRenderer
                 g = (tintG * tintAlpha + g * invAlpha) >> 8;
                 b = (tintB * tintAlpha + b * invAlpha) >> 8;
 
-                // Add diagonal glass reflection streak across the top/titlebar
-                if (actualY < titleBarHeight && ((actualX + actualY * 2) % 90 < 25))
-                {
-                    r = Math.Min(255, r + 35);
-                    g = Math.Min(255, g + 35);
-                    b = Math.Min(255, b + 40);
-                }
-
                 // Draw classic Aero borders (1px dark outer, 1px bright inner highlight)
                 if (actualX == 0 || actualX == width - 1 || actualY == 0 || actualY == height - 1)
                 {

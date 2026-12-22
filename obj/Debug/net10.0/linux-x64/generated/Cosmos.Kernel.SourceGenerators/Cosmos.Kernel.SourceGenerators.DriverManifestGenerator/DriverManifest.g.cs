@@ -6,7 +6,7 @@
 namespace Cosmos.Kernel.System.Internal;
 
 /// <summary>The drivers this kernel carries, registered in manifest order before the kernel starts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("Cosmos.Kernel.SourceGenerators.DriverManifestGenerator", "3.0.99.0")]
+[global::System.CodeDom.Compiler.GeneratedCode("Cosmos.Kernel.SourceGenerators.DriverManifestGenerator", "3.0.105.0")]
 internal static class DriverManifest
 {
     /// <summary>Registers every driver the manifest lists with the driver registry.</summary>

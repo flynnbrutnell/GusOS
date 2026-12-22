@@ -10,6 +10,7 @@
     "configProperties": {
       "Cosmos.Kernel.HAL.Interrupts.Enabled": true,
       "Cosmos.Kernel.HAL.UART.Enabled": true,
+      "Cosmos.Kernel.Core.BootConsole.Enabled": true,
       "Cosmos.Kernel.HAL.PCI.Enabled": true,
       "Cosmos.Kernel.System.Timer.Enabled": true,
       "Cosmos.Kernel.System.Input.Keyboard.Enabled": true,

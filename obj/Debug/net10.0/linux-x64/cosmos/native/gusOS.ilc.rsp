@@ -208,6 +208,7 @@ D:\GUSOS\obj\Debug\net10.0\linux-x64\cosmos\gusOS_patched.dll
 -r:D:\GUSOS\obj\Debug\net10.0\linux-x64\cosmos\ref\WindowsBase.dll
 --feature:Cosmos.Kernel.HAL.Interrupts.Enabled=true
 --feature:Cosmos.Kernel.HAL.UART.Enabled=true
+--feature:Cosmos.Kernel.Core.BootConsole.Enabled=true
 --feature:Cosmos.Kernel.HAL.PCI.Enabled=true
 --feature:Cosmos.Kernel.System.Timer.Enabled=true
 --feature:Cosmos.Kernel.System.Input.Keyboard.Enabled=true
@@ -245,6 +246,7 @@ D:\GUSOS\obj\Debug\net10.0\linux-x64\cosmos\gusOS_patched.dll
 --feature:System.Threading.Thread.EnableAutoreleasePool=false
 --runtimeknob:Cosmos.Kernel.HAL.Interrupts.Enabled=true
 --runtimeknob:Cosmos.Kernel.HAL.UART.Enabled=true
+--runtimeknob:Cosmos.Kernel.Core.BootConsole.Enabled=true
 --runtimeknob:Cosmos.Kernel.HAL.PCI.Enabled=true
 --runtimeknob:Cosmos.Kernel.System.Timer.Enabled=true
 --runtimeknob:Cosmos.Kernel.System.Input.Keyboard.Enabled=true
@@ -294,7 +296,7 @@ D:\GUSOS\obj\Debug\net10.0\linux-x64\cosmos\gusOS_patched.dll
 --initassembly:Cosmos.Kernel
 --initassembly:Cosmos.Kernel.System
 --systemmodule:System.Private.CoreLib
---directpinvokelist:"C:\Users\thebr\.nuget\packages\cosmos.kernel.core\3.0.99\build\\InteropAPI.txt"
+--directpinvokelist:"C:\Users\thebr\.nuget\packages\cosmos.kernel.core\3.0.105\build\\InteropAPI.txt"
 --splitinit
 --nativelib
 --noinlinetls

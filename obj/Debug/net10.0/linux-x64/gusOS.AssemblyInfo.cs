@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gusOS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+474f5a6178754cf04bc3d56aad9f67801b3e9d05")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95bc6152608d0a6831a77e37683e64ed381d4d5c")]
 [assembly: System.Reflection.AssemblyProductAttribute("gusOS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gusOS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
