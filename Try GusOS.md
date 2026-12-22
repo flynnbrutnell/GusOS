@@ -13,4 +13,21 @@ If you dont want to click the link, i'll show you how to install it using
 
 # Installing GusOS
 
-Install the [iso](https://github.com/flynnbrutnell/GusOS/releases/download/OperatingSystem/gusOS.iso) from my github
+Install the
+[iso](https://github.com/flynnbrutnell/GusOS/releases/download/OperatingSystem/gusOS.iso)
+
+# Running GusOS Using Cosmos
+
+Before you try and run GusOS I recommend using the way I do it.
+
+Firstly, install by using the
+[Windows](https://cosmosos.github.io/articles/user/install-windows.html),
+[Linux](https://cosmosos.github.io/articles/user/install-linux-macos.html), or
+[macOS](https://cosmosos.github.io/articles/user/install-linux-macos.html)
+Installers.
+
+After That, go back to the directory that you downloaded the [GusOS iso file]()
+and open it in the command line.
+
+Then run the <i><b>cosmos run --iso "your_gusos_iso_directory\gusOS.iso"</b></i>
+command to run it.
